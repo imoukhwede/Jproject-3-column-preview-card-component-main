@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&display=swap');
+
+/* root */
+:root {
+    --ff-heading: "Big Shoulders", sans-serif;
+    --ff-body: "Lexend Deca", sans-serif;
+
+    --fw-400: 400;
+    --fw-700: 700;
+    --fw-100: 100;
+
+
+    --fs-body: 1rem;
+    --fs-heading: 1.5rem;
+
+    --clr-Gold-500: hsl(31, 77%, 52%);
+    --clr-Cyan-800: hsl(184, 100%, 22%);
+    --clr-Green-950: hsl(179, 100%, 13%);
+    --clr-Transparent-white: hsla(0, 0%, 100%, 0.75);
+    --clr-Gray-100: hsl(0, 0%, 95%);
+
+}
+
+body {
+    background-color: var(--clr-Transparent-white);
+    font-size: var(--fs-body);
+    color: var(--clr-Transparent-white);
+    font-family: var(--ff-body);
+    line-height: 1.6;
+    font-weight: var(--fw-400);
+}
+
+/* text style */
+
+
+.title {
+    line-height: 1.1;
+    font-family: var(--ff-heading);
+    font-size: var(--fs-heading);
+    color: var(--clr-Gray-100);
+}
+
+
+/* general style */
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+.main-container {
+    justify-content: center;
+    min-height: 100dvh;
+}
+
+.container {
+    width: 59rem;
+    border-radius: .5rem;
+    overflow-y: hidden;
+    margin: 4rem 1rem;
+    flex-wrap: wrap;
+}
+
+.container>* {
+    flex-basis: 100%;
+    flex: 1 0 18rem;
+}
+
+.card {
+    padding: 3.5rem;
+    background-color: var(--clr-Cyan-800);
+}
+
+.container>*:nth-child(1) {
+    background-color: var(--clr-Gold-500);
+}
+
+.container>*:nth-child(3) {
+    background-color: var(--clr-Green-950);
+}
+
+.btn {
+    background-color: var(--clr-Gray-100);
+    color: var(--clr-Gold-500);
+    padding: .8rem 2rem;
+    font-size: inherit;
+    border: none;
+    border-radius: 999px;
+    border: 2px solid var(--clr-Gray-100);
+}
+
+.card *+* {
+    margin-top: 2rem;
+}
+
+.btn-2 {
+    color: var(--clr-Cyan-800);
+}
+
+.btn-3 {
+    color: var(--clr-Green-950);
+}
+
+.btn:hover {
+    color: var(--clr-Gray-100);
+    background-color: transparent;
+    cursor: pointer;
+    border: 2px solid var(--clr-Gray-100);
+    /* transition: background .3s ease; */
+}
+
+.disc {
+    margin-bottom: 4rem;
+}
